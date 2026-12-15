@@ -60,18 +60,18 @@
 
 ```bash
 # Project-scoped install
-npx skills add alifaguslerian/refspec
+npx skills add relnik/refspec
 
 # Global install (available across all projects)
-npx skills add alifaguslerian/refspec -g
+npx skills add relnik/refspec -g
 ```
 
 ### Selective Install (Per Skill)
 
 ```bash
-npx skills add alifaguslerian/refspec --skill refspec-ui
-npx skills add alifaguslerian/refspec --skill refspec-motion
-npx skills add alifaguslerian/refspec --skill refspec-audit
+npx skills add relnik/refspec --skill refspec-ui
+npx skills add relnik/refspec --skill refspec-motion
+npx skills add relnik/refspec --skill refspec-audit
 ```
 
 ---
